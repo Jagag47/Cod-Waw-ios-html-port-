@@ -1,2 +1,3 @@
 # Cod-Waw-ios-html-port-
 November 2009 World at war zombies ported to a html file, which you can use an app called "HTML keep" on the App Store to run it. Fully offline, free, with additional little mods. Also includes experimental bots for multiplayer. FULLY OFFLINE ONLY! NO JAILBREAK/SIDELOADING REQUIRED, COMPLETELY ON DEVICE!
+Once ran, it will ask for the IPA-please provide a IPA of the game (Cod waw ios), preferably the latest version on the internet archived. HD is supported aswell, but not recomended. I gave you the option to maximize the screen, so don't get HD just for the bigger screen.
